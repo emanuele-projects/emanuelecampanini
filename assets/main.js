@@ -4,7 +4,7 @@
   var BASE = root.getAttribute('data-base') || '';
 
   /* ---------- lingua ---------- */
-  function getLang(){ try{ return localStorage.getItem('ec-lang') || 'it'; }catch(e){ return 'it'; } }
+  function getLang(){ try{ return localStorage.getItem('ec-lang') || 'en'; }catch(e){ return 'it'; } }
   function setLang(l){
     root.setAttribute('data-lang', l); root.lang = l;
     try{ localStorage.setItem('ec-lang', l); }catch(e){}
@@ -83,6 +83,7 @@
     {it:'Caso: App per il viaggio incentive',en:'Case: Incentive-trip app',k:'02',go:BASE+'casi/app-incentive.html'},
     {it:'Caso: Milano Cortina 2026',en:'Case: Milano Cortina 2026',k:'03',go:BASE+'casi/milano-cortina.html'},
     {it:'Caso: Cvent + Veeva nel farmaceutico',en:'Case: Cvent + Veeva in pharma',k:'04',go:BASE+'casi/cvent-veeva.html'},
+    {it:'Caso: Convention e spillette',en:'Case: Convention and pins',k:'05',go:BASE+'casi/convention-spillette.html'},
     {it:'Competenze',en:'Skills',k:'',go:BASE+'index.html#competenze'},
     {it:'Scarica il CV (PDF)',en:'Download CV (PDF)',k:'PDF',fn:function(){ location.href = BASE+'cv/CV_Emanuele_Campanini_'+(EC.lang()==='en'?'EN':'IT')+'.pdf'; }},
     {it:'Stampa questa pagina come CV',en:'Print this page as a CV',k:'⌘P',fn:function(){ window.print(); }},

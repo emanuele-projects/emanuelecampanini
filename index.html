@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-lang="it" data-base="">
+<html lang="en" data-lang="en" data-base="">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,6 +14,22 @@
   .art-oly{background:radial-gradient(circle at 60% 20%,rgba(200,230,255,.28),transparent 55%),#0d1418}
   .art-cvent{background:radial-gradient(circle at 70% 40%,rgba(62,224,176,.28),transparent 55%),#0c1513}
   .case .art svg{position:absolute;inset:0;width:100%;height:100%}
+  .art-pin{background:radial-gradient(circle at 75% 40%,rgba(198,255,61,.14),transparent 55%),#10130c}
+  .case.wide{grid-column:1/-1;min-height:340px}
+  .take{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+  .take b{color:var(--ink);font-weight:500}
+  .box .it b span{color:inherit;font-size:inherit}
+
+  .cform{max-width:640px;margin:0 auto 40px;text-align:left;display:grid;gap:12px}
+  .cf-h{color:var(--mute);font-size:15px;text-align:center;margin-bottom:4px}
+  .cf-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .cform input,.cform textarea{width:100%;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);font:15px var(--sans);outline:none;transition:border-color .2s;resize:vertical}
+  .cform input:focus,.cform textarea:focus{border-color:var(--acc)}
+  .cform .err{border-color:#ff5f57}
+  .cform button{justify-self:start}
+  .cf-note{font-size:13px;color:var(--dim)}
+  @media(max-width:600px){.cf-row{grid-template-columns:1fr}}
+  @media print{.cform{display:none}}
 </style>
 </head>
 <body id="top">
@@ -47,7 +63,7 @@
       </p>
       <div class="cta rv d3">
         <a class="btn main" href="#progetti"><span data-l="it">Guarda i case study</span><span data-l="en">See the case studies</span> →</a>
-        <a class="btn" id="dl-cv" href="cv/CV_Emanuele_Campanini_IT.pdf" download><span data-l="it">Scarica il CV</span><span data-l="en">Download CV</span> ↓</a>
+        <a class="btn" id="dl-cv" href="cv/CV_Emanuele_Campanini_EN.pdf" download><span data-l="it">Scarica il CV</span><span data-l="en">Download CV</span> ↓</a>
       </div>
     </div>
     <div class="portrait rv d2">
@@ -115,7 +131,7 @@
   <div class="wrap">
     <div class="eyebrow rv">Case study</div>
     <h2 class="rv"><span data-l="it">Progetti che hanno <em>fatto la differenza</em></span><span data-l="en">Projects that <em>made a difference</em></span></h2>
-    <p class="lead rv" style="margin-bottom:50px"><span data-l="it">Quattro progetti raccontati per intero: il contesto, il problema vero, cosa abbiamo fatto e cosa è successo dopo.</span><span data-l="en">Four projects told in full: the context, the real problem, what we did and what happened next.</span></p>
+    <p class="lead rv" style="margin-bottom:50px"><span data-l="it">Cinque progetti raccontati per intero: il contesto, il problema vero, cosa abbiamo fatto e cosa è successo dopo.</span><span data-l="en">Five projects told in full: the context, the real problem, what we did and what happened next.</span></p>
 
     <div class="cases">
       <a class="case rv" data-tilt href="casi/digital-twin.html">
@@ -128,6 +144,7 @@
         <h3><span data-l="it">Il robot che va in fiera senza muoversi</span><span data-l="en">The robot that goes to trade fairs without moving</span></h3>
         <p><span data-l="it">Una proposta persa ha rivelato il bisogno vero. Ne è nato un gemello digitale 3D da €90K, oggi esteso a USA e Cina.</span><span data-l="en">A lost pitch revealed the real need. It became a €90K 3D digital twin, now being extended to the US and China.</span></p>
         <div class="meta"><span class="chip hot">€90K</span><span class="chip">Digital twin 3D</span><span class="chip"><span data-l="it">Tracciamento interesse</span><span data-l="en">Interest tracking</span></span></div>
+              <div class="take"><span data-l="it">Cosa mi porto via:</span><span data-l="en">What I took away:</span> <b><span data-l="it">Un no può essere un inizio</span><span data-l="en">A no can be a beginning</span></b></div>
       </a>
 
       <a class="case rv d1" data-tilt href="casi/app-incentive.html">
@@ -139,6 +156,7 @@
         <h3><span data-l="it">Un'app così riuscita che il C-level l'ha voluta altre tre volte</span><span data-l="en">An app the C-suite asked for three more times</span></h3>
         <p><span data-l="it">Agenda personale, mappe, gamification e premi, tutto tracciato fino al report finale.</span><span data-l="en">Personal agenda, maps, gamification and rewards, all tracked through to the final report.</span></p>
         <div class="meta"><span class="chip hot">~€25K + ~€20K</span><span class="chip">Gamification</span><span class="chip"><span data-l="it">Cliente ricorrente</span><span data-l="en">Repeat client</span></span></div>
+              <div class="take"><span data-l="it">Cosa mi porto via:</span><span data-l="en">What I took away:</span> <b><span data-l="it">Il miglior up-sell è un lavoro fatto bene</span><span data-l="en">The best upsell is a job well done</span></b></div>
       </a>
 
       <a class="case rv" data-tilt href="casi/milano-cortina.html">
@@ -150,6 +168,7 @@
         <h3>Milano Cortina 2026</h3>
         <p><span data-l="it">Circa 600 ospiti in una decina di giorni tra Cortina e Livigno, per un brand tecnologico globale, con report ogni giorno.</span><span data-l="en">Around 600 guests in about ten days between Cortina and Livigno, for a global tech brand, with reports every day.</span></p>
         <div class="meta"><span class="chip hot">~600 <span data-l="it">ospiti</span><span data-l="en">guests</span></span><span class="chip">~10 <span data-l="it">giorni</span><span data-l="en">days</span></span><span class="chip"><span data-l="it">Report quotidiani</span><span data-l="en">Daily reports</span></span></div>
+              <div class="take"><span data-l="it">Cosa mi porto via:</span><span data-l="en">What I took away:</span> <b><span data-l="it">Un dato serve solo se viene capito</span><span data-l="en">Data only helps if it's understood</span></b></div>
       </a>
 
       <a class="case rv d1" data-tilt href="casi/cvent-veeva.html">
@@ -161,7 +180,20 @@
         <h3><span data-l="it">Far parlare gli eventi con le vendite</span><span data-l="en">Making events talk to sales</span></h3>
         <p><span data-l="it">12 mesi per collegare Cvent al CRM Veeva: oggi la partecipazione agli eventi si lega agli acquisti.</span><span data-l="en">12 months to connect Cvent to the Veeva CRM: event attendance is now linked to purchases.</span></p>
         <div class="meta"><span class="chip hot"><span data-l="it">12 mesi</span><span data-l="en">12 months</span></span><span class="chip"><span data-l="it">15 utenti formati</span><span data-l="en">15 users trained</span></span><span class="chip">Up-sell</span></div>
+              <div class="take"><span data-l="it">Cosa mi porto via:</span><span data-l="en">What I took away:</span> <b><span data-l="it">Il lavoro vero inizia dopo la firma</span><span data-l="en">The real work starts after signing</span></b></div>
       </a>
+      <a class="case wide rv" data-tilt href="casi/convention-spillette.html">
+        <div class="art art-pin"><svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#c6ff3d" stroke-opacity=".3">
+          <circle cx="880" cy="170" r="70"/><circle cx="880" cy="170" r="52" stroke-dasharray="3 6"/><path d="M880 132l11 24 26 3-19 18 5 26-23-13-23 13 5-26-19-18 26-3z" fill="#c6ff3d" fill-opacity=".5"/>
+          <circle cx="1040" cy="110" r="34"/><circle cx="1010" cy="280" r="26"/><circle cx="740" cy="290" r="22"/></g></svg></div>
+        <span class="go">→</span>
+        <span class="tag">05 · Employee branding</span>
+        <h3><span data-l="it">Una spilletta che si guadagna solo lì</span><span data-l="en">A pin you can only earn there</span></h3>
+        <p><span data-l="it">Convention e meeting annuale dei manager di una catena internazionale della ristorazione: gamification e spillette a tiratura limitata. Premio Mattia Serafini 2024.</span><span data-l="en">Convention and annual meeting for the managers of an international restaurant chain: gamification and limited-edition pins. Mattia Serafini Award 2024.</span></p>
+        <div class="meta"><span class="chip hot"><span data-l="it">Premio Mattia Serafini 2024</span><span data-l="en">Mattia Serafini Award 2024</span></span><span class="chip">Gamification</span><span class="chip"><span data-l="it">Scarsità</span><span data-l="en">Scarcity</span></span></div>
+        <div class="take"><span data-l="it">Cosa mi porto via:</span><span data-l="en">What I took away:</span> <b><span data-l="it">La scarsità crea valore</span><span data-l="en">Scarcity creates value</span></b></div>
+      </a>
+
     </div>
   </div>
 </section>
@@ -204,15 +236,16 @@
         <div class="it"><b>Liceo Scientifico G.P. Vieusseux, Imperia</b><span data-l="it">Diploma di maturità scientifica · 2014-2019</span><span data-l="en">Scientific high school diploma · 2014-2019</span></div>
       </div>
       <div class="box rv d1">
-        <h4><span data-l="it">Certificazioni</span><span data-l="en">Certifications</span></h4>
+        <h4><span data-l="it">Certificazioni e premi</span><span data-l="en">Certifications & awards</span></h4>
         <div class="it"><b><span data-l="it">Assistente bagnanti</span><span data-l="en">Lifeguard</span></b><span data-l="it">Responsabilità e sangue freddo</span><span data-l="en">Responsibility and a cool head</span></div>
         <div class="it"><b><span data-l="it">Animatore</span><span data-l="en">Entertainment host</span></b><span data-l="it">Comunicazione e gestione dei gruppi</span><span data-l="en">Public speaking and group management</span></div>
         <div class="it"><b>Best Event Awards 2023</b><span data-l="it">Miglior innovazione tecnologica, con il team</span><span data-l="en">Best Technological Innovation, with the team</span></div>
+        <div class="it"><b><span data-l="it">Premio Mattia Serafini 2024</span><span data-l="en">Mattia Serafini Award 2024</span></b><span data-l="it">Unione Industriali Torino, con il team</span><span data-l="en">Unione Industriali Torino, with the team</span></div>
       </div>
       <div class="box rv d2">
         <h4><span data-l="it">Lingue</span><span data-l="en">Languages</span></h4>
         <div class="it"><b><span data-l="it">Italiano</span><span data-l="en">Italian</span></b><span data-l="it">Madrelingua</span><span data-l="en">Native</span></div>
-        <div class="it"><b><span data-l="it">Inglese</span><span data-l="en">English</span></b>B2 · Cambridge English: First</div>
+        <div class="it"><b><span data-l="it">Inglese</span><span data-l="en">English</span></b><span>B2 · Cambridge English: First</span></div>
       </div>
     </div>
   </div>
@@ -224,9 +257,20 @@
     <div class="eyebrow rv" style="justify-content:center"><span data-l="it">Contatti</span><span data-l="en">Contact</span></div>
     <h2 class="rv"><span data-l="it">Parliamone<em>.</em></span><span data-l="en">Let's talk<em>.</em></span></h2>
     <a class="mail rv" href="mailto:emanueleecampanini@gmail.com" data-copy="emanueleecampanini@gmail.com">emanueleecampanini@gmail.com</a>
+    <form class="cform rv" id="cform" novalidate>
+      <p class="cf-h"><span data-l="it">Oppure scrivimi da qui</span><span data-l="en">Or write to me here</span></p>
+      <div class="cf-row">
+        <input name="name" required autocomplete="name" data-ph-it="Nome" data-ph-en="Name">
+        <input name="email" type="email" required autocomplete="email" data-ph-it="La tua email" data-ph-en="Your email">
+      </div>
+      <input name="subject" data-ph-it="Oggetto (es. posizione o progetto)" data-ph-en="Subject (e.g. role or project)">
+      <textarea name="msg" rows="5" required data-ph-it="Messaggio" data-ph-en="Message"></textarea>
+      <button class="btn main" type="submit"><span data-l="it">Invia messaggio</span><span data-l="en">Send message</span> →</button>
+      <p class="cf-note"><span data-l="it">Il pulsante apre il tuo programma di posta con il messaggio già pronto.</span><span data-l="en">The button opens your email app with the message ready to send.</span></p>
+    </form>
     <div class="cta rv">
       <a class="btn main" href="https://www.linkedin.com/in/emanuele-campanini" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a class="btn" id="dl-cv2" href="cv/CV_Emanuele_Campanini_IT.pdf" download><span data-l="it">Scarica il CV in PDF</span><span data-l="en">Download the PDF CV</span> ↓</a>
+      <a class="btn" id="dl-cv2" href="cv/CV_Emanuele_Campanini_EN.pdf" download><span data-l="it">Scarica il CV in PDF</span><span data-l="en">Download the PDF CV</span> ↓</a>
       <button class="btn" onclick="window.print()"><span data-l="it">Stampa questa pagina</span><span data-l="en">Print this page</span></button>
     </div>
   </div>
@@ -351,6 +395,19 @@
   tabs.addEventListener('mouseover', function(e){ var b=e.target.closest('.sk-tab'); if(b && +b.dataset.i!==sk){ sk=+b.dataset.i; renderSK(); } });
   renderSK(); document.addEventListener('langchange', renderSK);
 
+
+  /* ---------- form di contatto (apre il client di posta) ---------- */
+  var cf=document.getElementById('cform');
+  function ph(){ cf.querySelectorAll('[data-ph-it]').forEach(function(el){ el.placeholder=el.getAttribute('data-ph-'+EC.lang()); }); }
+  ph(); document.addEventListener('langchange', ph);
+  cf.addEventListener('submit', function(e){
+    e.preventDefault(); var ok=true;
+    ['name','email','msg'].forEach(function(n){ var el=cf.elements[n], bad=!el.value.trim()||(n==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value)); el.classList.toggle('err',bad); if(bad) ok=false; });
+    if(!ok){ EC.toast(EC.t('Compila nome, email e messaggio','Please fill in name, email and message')); return; }
+    var sub=cf.elements.subject.value.trim()||EC.t('Contatto dal portfolio','Contact from portfolio');
+    var body=cf.elements.msg.value.trim()+'\n\n'+cf.elements.name.value.trim()+'\n'+cf.elements.email.value.trim();
+    location.href='mailto:emanueleecampanini@gmail.com?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
+  });
   /* ---------- terminale AI ---------- */
   var LAB={
     it:['<span class="d">$</span> <span class="k">prova</span> nuovo-strumento-ai','<span class="d">→ cosa sa fare? cosa risolve per il team?</span>','<span class="c">✓</span> idea utile trovata','<span class="d">$</span> <span class="k">costruisci</span> mini-app --uso preventivi','<span class="c">✓</span> il team la usa ogni giorno','<span class="d">$</span> <span class="k">porta</span> --da test --a caso-d-uso-per-il-business','<span class="c">✓</span> fatto. prossimo strumento…'],

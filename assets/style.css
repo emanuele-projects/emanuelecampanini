@@ -280,3 +280,4 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   a{color:#111}
 }
 .print-only{display:none}
+.results b span{font-size:inherit;color:inherit}
