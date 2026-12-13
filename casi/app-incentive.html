@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="it" data-lang="it" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App per il viaggio incentive | Emanuele Campanini</title>
+<meta name="title-it" content="App per il viaggio incentive | Emanuele Campanini">
+<meta name="title-en" content="Incentive-trip app | Emanuele Campanini">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.app-grid{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:center}
+.phone{width:280px;height:560px;border-radius:40px;border:2px solid #2c3346;background:#0b0d12;position:relative;overflow:hidden;box-shadow:0 30px 80px -30px rgba(255,107,74,.35)}
+.notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:90px;height:22px;border-radius:12px;background:#000;z-index:3}
+.scr{position:absolute;inset:44px 14px 74px;overflow:hidden}
+.scr h5{font:600 20px var(--serif);margin-bottom:12px}
+.scr .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:13px;animation:pop .4s backwards}
+.scr .card small{display:block;color:var(--acc);font:11px var(--mono)}
+.scr .map{height:200px;border-radius:12px;background:#12202a;position:relative;overflow:hidden;margin-bottom:10px}
+.scr .map i{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 6px rgba(255,107,74,.25)}
+.scr .prog{height:8px;background:var(--line);border-radius:8px;overflow:hidden;margin:6px 0 2px}.scr .prog i{display:block;height:100%;background:var(--acc)}
+.tabbar{position:absolute;left:0;right:0;bottom:0;height:70px;border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:center;background:#0e1118}
+.tabbar button{background:none;border:0;color:var(--dim);font:11px var(--sans);cursor:pointer;display:grid;gap:2px;justify-items:center}
+.tabbar button span{font-size:20px}.tabbar button.on{color:var(--acc)}
+.app-side h4{font:500 28px var(--serif);margin-bottom:10px}
+.app-side p{color:var(--mute);margin-bottom:12px}
+@media(max-width:900px){.app-grid{grid-template-columns:1fr}.phone{margin:auto}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="../index.html"><i></i>Emanuele Campanini</a>
+  <ul>
+    <li><a href="../index.html#progetti"><span data-l="it">Tutti i case study</span><span data-l="en">All case studies</span></a></li>
+    <li><a href="../index.html#contatti"><span data-l="it">Contatti</span><span data-l="en">Contact</span></a></li>
+  </ul>
+  <div class="tools">
+    <button class="pill" data-palette title="Ctrl+K"><kbd>Ctrl K</kbd></button>
+    <div class="lang"><button data-set="it">IT</button><button data-set="en">EN</button></div>
+  </div>
+</nav>
+
+<header class="c-hero">
+  <div class="bgart"><svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%"><defs><radialGradient id="g2" cx="25%" cy="30%"><stop offset="0" stop-color="#ff6b4a" stop-opacity=".35"/><stop offset="1" stop-color="#0b0d12" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="700" fill="url(#g2)"/><g fill="#ff6b4a" fill-opacity=".14"><circle cx="0" cy="0" r="2"/><circle cx="137" cy="89" r="3"/><circle cx="274" cy="178" r="4"/><circle cx="411" cy="267" r="5"/><circle cx="548" cy="356" r="6"/><circle cx="685" cy="445" r="2"/><circle cx="822" cy="534" r="3"/><circle cx="959" cy="623" r="4"/><circle cx="1096" cy="12" r="5"/><circle cx="33" cy="101" r="6"/><circle cx="170" cy="190" r="2"/><circle cx="307" cy="279" r="3"/><circle cx="444" cy="368" r="4"/><circle cx="581" cy="457" r="5"/><circle cx="718" cy="546" r="6"/><circle cx="855" cy="635" r="2"/><circle cx="992" cy="24" r="3"/><circle cx="1129" cy="113" r="4"/><circle cx="66" cy="202" r="5"/><circle cx="203" cy="291" r="6"/><circle cx="340" cy="380" r="2"/><circle cx="477" cy="469" r="3"/><circle cx="614" cy="558" r="4"/><circle cx="751" cy="647" r="5"/><circle cx="888" cy="36" r="6"/><circle cx="1025" cy="125" r="2"/><circle cx="1162" cy="214" r="3"/><circle cx="99" cy="303" r="4"/><circle cx="236" cy="392" r="5"/><circle cx="373" cy="481" r="6"/><circle cx="510" cy="570" r="2"/><circle cx="647" cy="659" r="3"/><circle cx="784" cy="48" r="4"/><circle cx="921" cy="137" r="5"/><circle cx="1058" cy="226" r="6"/><circle cx="1195" cy="315" r="2"/><circle cx="132" cy="404" r="3"/><circle cx="269" cy="493" r="4"/><circle cx="406" cy="582" r="5"/><circle cx="543" cy="671" r="6"/><circle cx="680" cy="60" r="2"/><circle cx="817" cy="149" r="3"/><circle cx="954" cy="238" r="4"/><circle cx="1091" cy="327" r="5"/><circle cx="28" cy="416" r="6"/><circle cx="165" cy="505" r="2"/><circle cx="302" cy="594" r="3"/><circle cx="439" cy="683" r="4"/><circle cx="576" cy="72" r="5"/><circle cx="713" cy="161" r="6"/><circle cx="850" cy="250" r="2"/><circle cx="987" cy="339" r="3"/><circle cx="1124" cy="428" r="4"/><circle cx="61" cy="517" r="5"/><circle cx="198" cy="606" r="6"/><circle cx="335" cy="695" r="2"/><circle cx="472" cy="84" r="3"/><circle cx="609" cy="173" r="4"/><circle cx="746" cy="262" r="5"/><circle cx="883" cy="351" r="6"/><circle cx="1020" cy="440" r="2"/><circle cx="1157" cy="529" r="3"/><circle cx="94" cy="618" r="4"/><circle cx="231" cy="7" r="5"/><circle cx="368" cy="96" r="6"/><circle cx="505" cy="185" r="2"/><circle cx="642" cy="274" r="3"/><circle cx="779" cy="363" r="4"/><circle cx="916" cy="452" r="5"/><circle cx="1053" cy="541" r="6"/><circle cx="1190" cy="630" r="2"/><circle cx="127" cy="19" r="3"/><circle cx="264" cy="108" r="4"/><circle cx="401" cy="197" r="5"/><circle cx="538" cy="286" r="6"/><circle cx="675" cy="375" r="2"/><circle cx="812" cy="464" r="3"/><circle cx="949" cy="553" r="4"/><circle cx="1086" cy="642" r="5"/><circle cx="23" cy="31" r="6"/><circle cx="160" cy="120" r="2"/><circle cx="297" cy="209" r="3"/><circle cx="434" cy="298" r="4"/><circle cx="571" cy="387" r="5"/><circle cx="708" cy="476" r="6"/><circle cx="845" cy="565" r="2"/><circle cx="982" cy="654" r="3"/><circle cx="1119" cy="43" r="4"/><circle cx="56" cy="132" r="5"/><circle cx="193" cy="221" r="6"/></g></svg></div>
+  <div class="wrap">
+    <a class="back rv" href="../index.html#progetti">← <span data-l="it">Torna ai progetti</span><span data-l="en">Back to projects</span></a>
+    <div class="eyebrow rv">Case study 02 · <span data-l="it">Viaggio incentive</span><span data-l="en">Incentive trip</span></div>
+    <h1 class="rv d1"><span data-l="it">Un'app così riuscita che il C-level <em>l'ha voluta altre tre volte</em></span><span data-l="en">An app the C-suite <em>asked for three more times</em></span></h1>
+    <p class="lead rv d2"><span data-l="it">Per il viaggio incentive di un'azienda italiana abbiamo costruito un'esperienza digitale completa, dall'invito al report finale. Il risultato ha trasformato un progetto singolo in un cliente ricorrente.</span><span data-l="en">For an Italian company's incentive trip we built a complete digital experience, from the invitation to the final report. The result turned a one-off project into a repeat client.</span></p>
+    <div class="facts rv d3"><div><small><span data-l="it">Cliente</span><span data-l="en">Client</span></small><span data-l="it">Azienda italiana</span><span data-l="en">Italian corporate client</span></div><div><small><span data-l="it">Valore</span><span data-l="en">Value</span></small><span data-l="it">~€25K</span><span data-l="en">~€25K</span></div><div><small><span data-l="it">Dopo</span><span data-l="en">Afterwards</span></small><span data-l="it">+3 eventi (~€20K)</span><span data-l="en">+3 events (~€20K)</span></div><div><small><span data-l="it">Soluzione</span><span data-l="en">Solution</span></small><span data-l="it">Registrazione + app evento</span><span data-l="en">Registration + event app</span></div></div>
+  </div>
+</header>
+
+<main class="wrap c-body">
+  <aside class="toc"><a href="#contesto"><span data-l="it">Contesto</span><span data-l="en">Context</span></a><a href="#problema"><span data-l="it">Il problema vero</span><span data-l="en">The real problem</span></a><a href="#soluzione"><span data-l="it">Cosa abbiamo fatto</span><span data-l="en">What we did</span></a><a href="#risultati"><span data-l="it">Risultati</span><span data-l="en">Results</span></a><a href="#lezione"><span data-l="it">Cosa mi porto via</span><span data-l="en">What I took away</span></a></aside>
+  <div><section class="c-sec rv" id="contesto"><div class="eyebrow"><span data-l="it">Contesto</span><span data-l="en">Context</span></div><h2><span data-l="it">Un viaggio premio <em>da ricordare</em></span><span data-l="en">A reward trip <em>to remember</em></span></h2><p data-l="it">Un'azienda italiana organizzava un viaggio incentive per premiare le sue persone. Voleva un'esperienza curata dall'inizio alla fine, e voleva sapere com'era andata.</p><p data-l="en">An Italian company was organising an incentive trip to reward its people. It wanted an experience that felt looked-after from start to finish, and it wanted to know how it went.</p></section><section class="c-sec rv" id="problema"><div class="eyebrow"><span data-l="it">Il problema vero</span><span data-l="en">The real problem</span></div><h2><span data-l="it">Coinvolgere le persone <em>e misurarlo</em></span><span data-l="en">Engaging people <em>and measuring it</em></span></h2><p data-l="it">In un viaggio incentive non basta che tutto fili liscio: i partecipanti devono sentirsi premiati, e il cliente deve poter mostrare internamente che l'investimento ha funzionato. Servivano quindi coinvolgimento e dati, insieme.</p><p data-l="en">On an incentive trip it isn't enough for everything to run smoothly: participants need to feel rewarded, and the client needs to show internally that the investment worked. So we needed engagement and data, together.</p></section><section class="c-sec rv" id="soluzione"><div class="eyebrow"><span data-l="it">Cosa abbiamo fatto</span><span data-l="en">What we did</span></div><h2><span data-l="it">Un unico percorso digitale, <em>dall'invito al report</em></span><span data-l="en">One digital journey, <em>from invite to report</em></span></h2><ol class="steps"><li><span data-l="it"><b>Inviti e registrazione</b> online per tutti i partecipanti.</span><span data-l="en"><b>Invitations and registration</b> online for every participant.</span></li><li><span data-l="it"><b>App dell'evento</b> con agenda personalizzata giorno per giorno e mappe.</span><span data-l="en"><b>Event app</b> with a personalised day-by-day agenda and maps.</span></li><li><span data-l="it"><b>Gamification, condivisione di foto e premi</b> per tenere alto il coinvolgimento durante il viaggio.</span><span data-l="en"><b>Gamification, photo sharing and rewards</b> to keep engagement high during the trip.</span></li><li><span data-l="it"><b>Tracciamento</b> di ogni passaggio, fino al <b>report finale</b> per il cliente.</span><span data-l="en"><b>Tracking</b> of every step, through to the client's <b>final report</b>.</span></li></ol>
+<div class="widget" id="app">
+  <div class="wh"><b><span data-l="it">Sfoglia l'app</span><span data-l="en">Browse the app</span></b><span style="font-size:13px;color:var(--dim)"><span data-l="it">Tocca le icone in basso</span><span data-l="en">Tap the icons at the bottom</span></span></div>
+  <div class="app-grid">
+    <div class="phone"><div class="notch"></div><div class="scr" id="scr"></div>
+      <div class="tabbar" id="tabbar"></div></div>
+    <div class="app-side" id="appside"></div>
+  </div>
+  <p style="margin:16px 0 0;font-size:13px;color:var(--dim)"><span data-l="it">Ricostruzione illustrativa: contenuti di esempio, non l'app del cliente.</span><span data-l="en">Illustrative reconstruction: sample content, not the client's app.</span></p>
+</div></section><section class="c-sec rv" id="risultati"><div class="eyebrow"><span data-l="it">Risultati</span><span data-l="en">Results</span></div><h2><span data-l="it">Da progetto singolo <em>a cliente ricorrente</em></span><span data-l="en">From one-off project <em>to repeat client</em></span></h2><div class="results"><div><b>~€25K</b><span data-l="it">valore del progetto iniziale</span><span data-l="en">value of the initial project</span></div><div><b>3+</b><span data-l="it">altri eventi in cui il C-level ha chiesto di riusare la soluzione</span><span data-l="en">more events where the C-suite asked to reuse the solution</span></div><div><b>~€20K</b><span data-l="it">di valore aggiuntivo, tra fiere e nurturing dopo l'evento</span><span data-l="en">in additional value, across trade fairs and post-event nurturing</span></div></div><p data-l="it">Il C-level ne è rimasto così soddisfatto da chiedere la stessa soluzione per altri eventi: dal viaggio incentive si è passati a fiere ed eventi più piccoli.</p><p data-l="en">The C-suite liked it enough to ask for the same solution at other events: from the incentive trip we moved on to trade fairs and smaller events.</p></section><section class="c-sec rv" id="lezione"><div class="eyebrow"><span data-l="it">Cosa mi porto via</span><span data-l="en">What I took away</span></div><h2><span data-l="it">Il miglior up-sell <em>è un lavoro fatto bene</em></span><span data-l="en">The best upsell <em>is a job well done</em></span></h2><p data-l="it">Non abbiamo dovuto “vendere” i tre eventi successivi: è stato il cliente a chiederli, perché aveva visto il risultato e lo aveva nei numeri del report.</p><p data-l="en">We didn't have to “sell” the next three events: the client asked for them, because they had seen the result and had it in the numbers of the report.</p><p data-l="it">Da qui viene il mio modo di lavorare sugli account: misurare sempre, e usare i dati per mostrare il valore prima di proporre il passo successivo.</p><p data-l="en">That's where my approach to accounts comes from: always measure, and use the data to show value before proposing the next step.</p></section></div>
+</main>
+
+<div class="wrap">
+  <a class="nextcase" href="milano-cortina.html">
+    <small><span data-l="it">Prossimo case study</span><span data-l="en">Next case study</span> →</small>
+    <h3><span data-l="it">Milano Cortina 2026</span><span data-l="en">Milano Cortina 2026</span></h3>
+  </a>
+</div>
+<footer><div class="wrap"><span>© 2026 Emanuele Campanini · Torino</span><a href="../index.html"><span data-l="it">Torna alla home</span><span data-l="en">Back to home</span></a></div></footer>
+<script src="../assets/main.js"></script>
+<script>
+(function(){
+  var T=[
+   {k:'ag',i:'📅',it:{n:'Agenda',h:'Agenda personale',p:'Ogni partecipante vede il proprio programma, giorno per giorno: niente più fogli stampati né domande allo staff su dove andare.',
+      s:'<h5>Giorno 2</h5><div class="card"><small>08:30</small>Colazione e briefing</div><div class="card"><small>10:00</small>Escursione, gruppo B</div><div class="card"><small>13:00</small>Pranzo</div><div class="card"><small>20:30</small>Cena di gala</div>'},
+      en:{n:'Agenda',h:'Personal agenda',p:'Each participant sees their own programme, day by day: no more printed sheets or questions to staff about where to go.',
+      s:'<h5>Day 2</h5><div class="card"><small>08:30</small>Breakfast & briefing</div><div class="card"><small>10:00</small>Excursion, group B</div><div class="card"><small>13:00</small>Lunch</div><div class="card"><small>20:30</small>Gala dinner</div>'}},
+   {k:'map',i:'🗺️',it:{n:'Mappe',h:'Mappe',p:'I luoghi del viaggio a portata di mano, con i punti di ritrovo.',s:'<h5>Dove sono?</h5><div class="map"><i style="left:30%;top:40%"></i><i style="left:65%;top:60%"></i><i style="left:50%;top:22%"></i></div><div class="card"><small>RITROVO</small>Hall dell\'hotel, 09:45</div>'},
+      en:{n:'Maps',h:'Maps',p:'The trip\'s locations at hand, with meeting points.',s:'<h5>Where am I?</h5><div class="map"><i style="left:30%;top:40%"></i><i style="left:65%;top:60%"></i><i style="left:50%;top:22%"></i></div><div class="card"><small>MEETING POINT</small>Hotel lobby, 09:45</div>'}},
+   {k:'gm',i:'🎯',it:{n:'Sfide',h:'Gamification',p:'Sfide e attività durante il viaggio che tengono alto il coinvolgimento e generano dati su cosa piace di più.',s:'<h5>Sfide</h5><div class="card">Scatta una foto al punto panoramico<div class="prog"><i style="width:100%"></i></div><small>COMPLETATA</small></div><div class="card">Partecipa a 3 attività<div class="prog"><i style="width:66%"></i></div><small>2 / 3</small></div><div class="card">Quiz sull\'azienda<div class="prog"><i style="width:20%"></i></div><small>IN CORSO</small></div>'},
+      en:{n:'Challenges',h:'Gamification',p:'Challenges and activities during the trip that keep engagement high and generate data on what people like most.',s:'<h5>Challenges</h5><div class="card">Take a photo at the viewpoint<div class="prog"><i style="width:100%"></i></div><small>DONE</small></div><div class="card">Join 3 activities<div class="prog"><i style="width:66%"></i></div><small>2 / 3</small></div><div class="card">Company quiz<div class="prog"><i style="width:20%"></i></div><small>IN PROGRESS</small></div>'}},
+   {k:'pr',i:'🏆',it:{n:'Premi',h:'Premi',p:'Le sfide si trasformano in premi: un motivo in più per partecipare e usare l\'app.',s:'<h5>I tuoi premi</h5><div class="card" style="text-align:center;padding:24px"><div style="font-size:42px">🏆</div><b>Esploratore</b><small>SBLOCCATO</small></div><div class="card"><small>PROSSIMO</small>Completa 1 sfida per il premio finale</div>'},
+      en:{n:'Rewards',h:'Rewards',p:'Challenges turn into rewards: one more reason to take part and use the app.',s:'<h5>Your rewards</h5><div class="card" style="text-align:center;padding:24px"><div style="font-size:42px">🏆</div><b>Explorer</b><small>UNLOCKED</small></div><div class="card"><small>NEXT</small>Complete 1 challenge for the final prize</div>'}},
+   {k:'rp',i:'📊',it:{n:'Report',h:'Tutto tracciato fino al report',p:'Dall\'invito alla registrazione, fino all\'ultima attività: ogni passaggio diventa un dato nel report finale per il cliente.',s:'<h5>Report finale</h5><div class="card">Inviti → registrazioni<div class="prog"><i style="width:90%"></i></div></div><div class="card">Uso dell\'app<div class="prog"><i style="width:75%"></i></div></div><div class="card">Sfide completate<div class="prog"><i style="width:60%"></i></div></div><div class="card"><small>ESEMPIO</small>Valori illustrativi</div>'},
+      en:{n:'Report',h:'Tracked through to the report',p:'From invitation and registration to the last activity: every step becomes data in the client\'s final report.',s:'<h5>Final report</h5><div class="card">Invites → registrations<div class="prog"><i style="width:90%"></i></div></div><div class="card">App usage<div class="prog"><i style="width:75%"></i></div></div><div class="card">Challenges completed<div class="prog"><i style="width:60%"></i></div></div><div class="card"><small>EXAMPLE</small>Illustrative values</div>'}}
+  ], cur=0;
+  function r(){ var l=EC.lang(), t=T[cur][l];
+    document.getElementById('tabbar').innerHTML=T.map(function(x,i){ return '<button class="'+(i===cur?'on':'')+'" data-i="'+i+'"><span>'+x.i+'</span>'+x[l].n+'</button>'; }).join('');
+    document.getElementById('scr').innerHTML=t.s;
+    document.getElementById('appside').innerHTML='<h4>'+t.h+'</h4><p>'+t.p+'</p>';
+  }
+  document.getElementById('tabbar').addEventListener('click', function(e){ var b=e.target.closest('button'); if(b){ cur=+b.dataset.i; r(); } });
+  r(); document.addEventListener('langchange', r);
+})();
+</script>
+</body>
+</html>

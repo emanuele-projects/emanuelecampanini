@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="it" data-lang="it" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital twin per la robotica | Emanuele Campanini</title>
+<meta name="title-it" content="Digital twin per la robotica | Emanuele Campanini">
+<meta name="title-en" content="Robotics digital twin | Emanuele Campanini">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.twin-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:22px}
+.twin-stage{position:relative;border-radius:14px;background:#0b0f1c;overflow:hidden}
+.twin-stage svg{width:100%;display:block}
+.st{cursor:pointer}.st .halo{transform-box:fill-box;transform-origin:center;animation:halo 2.2s infinite}
+@keyframes halo{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(1.8)}}
+.st:hover .body{fill:#ff6b4a}
+.truck{position:absolute;inset:0;background:rgba(11,13,18,.94);display:none;place-items:center;text-align:center;padding:30px;color:var(--mute)}
+.truck.on{display:grid}.truck b{display:block;font-family:var(--serif);font-size:48px;color:var(--acc);font-weight:500}
+.twin-side .ts-h{font:12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.bar-row{margin-bottom:10px;font-size:14px}.bar-row .bl{display:flex;justify-content:space-between;color:var(--mute)}
+.bar-row .bt{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-top:4px}
+.bar-row .bt i{display:block;height:100%;background:linear-gradient(90deg,var(--acc2),var(--acc));width:0;transition:width .5s}
+.bar-row.top .bl{color:var(--ink)}
+.sheet{margin-top:14px;border:1px dashed var(--line);border-radius:12px;padding:14px;font-size:14px;color:var(--mute);min-height:96px}
+.sheet b{color:var(--ink);display:block;margin-bottom:4px}
+@media(max-width:900px){.twin-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="../index.html"><i></i>Emanuele Campanini</a>
+  <ul>
+    <li><a href="../index.html#progetti"><span data-l="it">Tutti i case study</span><span data-l="en">All case studies</span></a></li>
+    <li><a href="../index.html#contatti"><span data-l="it">Contatti</span><span data-l="en">Contact</span></a></li>
+  </ul>
+  <div class="tools">
+    <button class="pill" data-palette title="Ctrl+K"><kbd>Ctrl K</kbd></button>
+    <div class="lang"><button data-set="it">IT</button><button data-set="en">EN</button></div>
+  </div>
+</nav>
+
+<header class="c-hero">
+  <div class="bgart"><svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%"><defs><radialGradient id="g1" cx="75%" cy="30%"><stop offset="0" stop-color="#7c9cff" stop-opacity=".35"/><stop offset="1" stop-color="#0b0d12" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="700" fill="url(#g1)"/><g stroke="#7c9cff" stroke-opacity=".18" fill="none"><path d="M600 100 L1200 400"/><path d="M600 100 L0 400"/><path d="M540 130 L1140 430"/><path d="M660 130 L60 430"/><path d="M480 160 L1080 460"/><path d="M720 160 L120 460"/><path d="M420 190 L1020 490"/><path d="M780 190 L180 490"/><path d="M360 220 L960 520"/><path d="M840 220 L240 520"/><path d="M300 250 L900 550"/><path d="M900 250 L300 550"/><path d="M240 280 L840 580"/><path d="M960 280 L360 580"/><path d="M180 310 L780 610"/><path d="M1020 310 L420 610"/><path d="M120 340 L720 640"/><path d="M1080 340 L480 640"/><path d="M60 370 L660 670"/><path d="M1140 370 L540 670"/></g></svg></div>
+  <div class="wrap">
+    <a class="back rv" href="../index.html#progetti">← <span data-l="it">Torna ai progetti</span><span data-l="en">Back to projects</span></a>
+    <div class="eyebrow rv">Case study 01 · <span data-l="it">Robotica industriale</span><span data-l="en">Industrial robotics</span></div>
+    <h1 class="rv d1"><span data-l="it">Il robot che va in fiera <em>senza muoversi</em></span><span data-l="en">The robot that goes to trade fairs <em>without moving</em></span></h1>
+    <p class="lead rv d2"><span data-l="it">Una proposta per lo showroom di una multinazionale della robotica non è andata in porto. Ascoltando il perché, abbiamo trovato il bisogno vero e costruito il progetto più grande del mio portafoglio.</span><span data-l="en">A showroom pitch to a robotics multinational didn't close. By listening to why, we found the real need and built the largest project in my portfolio.</span></p>
+    <div class="facts rv d3"><div><small><span data-l="it">Cliente</span><span data-l="en">Client</span></small><span data-l="it">Multinazionale della robotica</span><span data-l="en">Robotics multinational</span></div><div><small><span data-l="it">Valore</span><span data-l="en">Value</span></small><span data-l="it">€90K</span><span data-l="en">€90K</span></div><div><small><span data-l="it">Soluzione</span><span data-l="en">Solution</span></small><span data-l="it">Digital twin 3D interattivo</span><span data-l="en">Interactive 3D digital twin</span></div><div><small><span data-l="it">Oggi</span><span data-l="en">Today</span></small><span data-l="it">Esteso a USA e Cina</span><span data-l="en">Extending to the US & China</span></div></div>
+  </div>
+</header>
+
+<main class="wrap c-body">
+  <aside class="toc"><a href="#contesto"><span data-l="it">Contesto</span><span data-l="en">Context</span></a><a href="#problema"><span data-l="it">Il problema vero</span><span data-l="en">The real problem</span></a><a href="#soluzione"><span data-l="it">Cosa abbiamo fatto</span><span data-l="en">What we did</span></a><a href="#risultati"><span data-l="it">Risultati</span><span data-l="en">Results</span></a><a href="#lezione"><span data-l="it">Cosa mi porto via</span><span data-l="en">What I took away</span></a></aside>
+  <div><section class="c-sec rv" id="contesto"><div class="eyebrow"><span data-l="it">Contesto</span><span data-l="en">Context</span></div><h2><span data-l="it">Una proposta che <em>non ha chiuso</em></span><span data-l="en">A pitch that <em>didn't close</em></span></h2><p data-l="it">Il cliente è una multinazionale della robotica industriale. Il primo contatto è partito da una proposta per l'inaugurazione del suo showroom: un'occasione importante, che però non è andata in porto.</p><p data-l="en">The client is an industrial robotics multinational. The first contact started with a proposal for the opening of its showroom: a big opportunity that, in the end, didn't close.</p><p data-l="it">Invece di archiviare la trattativa, sono rimasto in ascolto. Parlando con il loro team tecnico è emerso un problema molto più concreto, e molto più costoso.</p><p data-l="en">Instead of filing the deal away, I kept listening. Talking with their technical team, a much more concrete and much more expensive problem came up.</p></section><section class="c-sec rv" id="problema"><div class="eyebrow"><span data-l="it">Il problema vero</span><span data-l="en">The real problem</span></div><h2><span data-l="it">Portare un braccio robotico in fiera costa <em>circa €40K</em></span><span data-l="en">Shipping a robotic arm to a fair costs <em>around €40K</em></span></h2><p data-l="it">Per mostrare i propri prodotti alle fiere, il cliente doveva spostare robot veri. Ogni braccio robotico in trasferta costava circa €40K, e alla fine della fiera non restava nessun dato su cosa avesse davvero interessato i visitatori.</p><p data-l="en">To show its products at trade fairs, the client had to move real robots. Every robotic arm on the road cost around €40K, and after the fair there was no data on what visitors had actually cared about.</p><blockquote class="quote"><span data-l="it">La domanda giusta non era “come inauguriamo lo showroom?”, ma “come mostriamo i robot senza spostarli?”</span><span data-l="en">The right question wasn't “how do we open the showroom?” but “how do we show the robots without moving them?”</span></blockquote></section><section class="c-sec rv" id="soluzione"><div class="eyebrow"><span data-l="it">Cosa abbiamo fatto</span><span data-l="en">What we did</span></div><h2><span data-l="it">Un gemello digitale <em>che misura l'interesse</em></span><span data-l="en">A digital twin <em>that measures interest</em></span></h2><ol class="steps"><li><span data-l="it"><b>Analisi dei requisiti</b> con il team tecnico del cliente: quali prodotti mostrare, a chi e con quale livello di dettaglio.</span><span data-l="en"><b>Requirements analysis</b> with the client's technical team: which products to show, to whom and in how much detail.</span></li><li><span data-l="it"><b>Proposta tecnica</b> presentata e venduta al team tecnico del cliente.</span><span data-l="en"><b>Technical proposal</b> presented and sold to the client's technical team.</span></li><li><span data-l="it"><b>Gemello digitale 3D interattivo</b> di una linea logistica, con le schede tecniche di ogni prodotto, basato sull'AI.</span><span data-l="en"><b>Interactive, AI-based 3D digital twin</b> of a logistics line, with a technical sheet for each product.</span></li><li><span data-l="it"><b>Tracciamento delle interazioni</b>: ogni scheda aperta viene registrata, così il cliente vede quali prodotti interessano di più.</span><span data-l="en"><b>Interaction tracking</b>: every sheet opened is logged, so the client sees which products draw the most interest.</span></li><li><span data-l="it"><b>Coordinamento del progetto</b> tra fornitore tecnologico, team interno e cliente, dal primo brief alla consegna.</span><span data-l="en"><b>Project lead</b> between technology vendor, internal team and client, from first brief to delivery.</span></li></ol>
+<div class="widget" id="twin">
+  <div class="wh"><b><span data-l="it">Prova il twin: clicca le postazioni</span><span data-l="en">Try the twin: click the stations</span></b>
+    <div class="seg"><button class="on" data-m="twin"><span data-l="it">Fiera con digital twin</span><span data-l="en">Fair with digital twin</span></button><button data-m="truck"><span data-l="it">Fiera tradizionale</span><span data-l="en">Traditional fair</span></button></div></div>
+  <div class="twin-grid">
+    <div class="twin-stage">
+      <svg viewBox="0 0 520 330" id="twin-svg">
+        <g id="iso" stroke="#2c3550" fill="none">
+          <path d="M40 200 L260 80 L480 200 L260 320 Z" fill="#11162a"/>
+          <path d="M100 200 L260 113 L420 200" stroke-dasharray="4 6" stroke="#3a4770"/>
+          <path d="M140 222 L300 135" stroke="#3a4770"/><path d="M180 244 L340 157" stroke="#3a4770"/>
+        </g>
+        <g id="flow"></g>
+        <g id="stations"></g>
+      </svg>
+      <div class="truck" id="truck">
+        <div class="truck-in">
+          <div style="font-size:54px">🚚</div>
+          <b>~€40K</b>
+          <span data-l="it">per spedire un solo braccio robotico in fiera. E alla fine nessun dato su cosa ha interessato i visitatori.</span><span data-l="en">to ship a single robotic arm to a fair. And at the end, no data on what visitors cared about.</span>
+        </div>
+      </div>
+    </div>
+    <div class="twin-side">
+      <div class="ts-h"><span data-l="it">Interesse per prodotto</span><span data-l="en">Interest by product</span></div>
+      <div id="bars"></div>
+      <div id="sheet" class="sheet"><span data-l="it">Clicca una postazione per aprire la scheda tecnica.</span><span data-l="en">Click a station to open its technical sheet.</span></div>
+      <button class="btn" id="sim" style="margin-top:14px;width:100%;justify-content:center"><span data-l="it">Simula 50 visitatori</span><span data-l="en">Simulate 50 visitors</span></button>
+    </div>
+  </div>
+  <p class="note" style="margin:16px 0 0;font-size:13px;color:var(--dim)"><span data-l="it">Ricostruzione illustrativa: prodotti e numeri sono di esempio, non i dati del cliente.</span><span data-l="en">Illustrative reconstruction: products and numbers are examples, not the client's data.</span></p>
+</div></section><section class="c-sec rv" id="risultati"><div class="eyebrow"><span data-l="it">Risultati</span><span data-l="en">Results</span></div><h2><span data-l="it">Da proposta persa a <em>progetto più grande</em></span><span data-l="en">From lost pitch to <em>largest project</em></span></h2><div class="results"><div><b>€90K</b><span data-l="it">valore del progetto, il più grande del mio portafoglio</span><span data-l="en">project value, the largest in my portfolio</span></div><div><b>~€40K</b><span data-l="it">il costo di spedizione di un braccio robotico che il twin evita</span><span data-l="en">the shipping cost of one robotic arm that the twin avoids</span></div><div><b>USA + Cina</b><span data-l="it">dove il cliente sta estendendo il twin per lanciare la sua nuova offerta integrata</span><span data-l="en">where the client is extending the twin to launch its new integrated offer</span></div></div></section><section class="c-sec rv" id="lezione"><div class="eyebrow"><span data-l="it">Cosa mi porto via</span><span data-l="en">What I took away</span></div><h2><span data-l="it">Un no <em>può essere un inizio</em></span><span data-l="en">A no <em>can be a beginning</em></span></h2><p data-l="it">Una trattativa che non chiude non è per forza un fallimento, se ti fa capire cosa serve davvero al cliente. Il valore non stava nell'evento che avevamo proposto, ma in un problema che il cliente viveva a ogni fiera.</p><p data-l="en">A deal that doesn't close isn't necessarily a failure, if it shows you what the client really needs. The value wasn't in the event we had pitched, but in a problem the client faced at every fair.</p><p data-l="it">E una soluzione che produce dati si vende meglio: il twin non sostituisce solo il robot, ma dice al cliente su quali prodotti puntare.</p><p data-l="en">And a solution that produces data sells better: the twin doesn't just replace the robot, it tells the client which products to bet on.</p></section></div>
+</main>
+
+<div class="wrap">
+  <a class="nextcase" href="app-incentive.html">
+    <small><span data-l="it">Prossimo case study</span><span data-l="en">Next case study</span> →</small>
+    <h3><span data-l="it">Un'app che il C-level ha voluto altre tre volte</span><span data-l="en">An app the C-suite asked for three more times</span></h3>
+  </a>
+</div>
+<footer><div class="wrap"><span>© 2026 Emanuele Campanini · Torino</span><a href="../index.html"><span data-l="it">Torna alla home</span><span data-l="en">Back to home</span></a></div></footer>
+<script src="../assets/main.js"></script>
+<script>
+(function(){
+  var S=[{x:150,y:190,it:'Braccio robotico',en:'Robotic arm',w:5},{x:215,y:150,it:'Cobot',en:'Cobot',w:3},{x:290,y:115,it:'Navetta autonoma',en:'Autonomous shuttle',w:4},
+         {x:330,y:215,it:'Pallettizzatore',en:'Palletiser',w:2},{x:400,y:185,it:'Sistema di visione',en:'Vision system',w:3}];
+  var cnt=S.map(function(){return 0;}), g=document.getElementById('stations'), flow=document.getElementById('flow'), NS='http://www.w3.org/2000/svg';
+  S.forEach(function(s,i){
+    var el=document.createElementNS(NS,'g'); el.setAttribute('class','st'); el.dataset.i=i;
+    el.innerHTML='<circle class="halo" cx="'+s.x+'" cy="'+s.y+'" r="16" fill="none" stroke="#ff6b4a"/>'+
+      '<path class="body" d="M'+(s.x-16)+' '+s.y+' l16 -9 16 9 -16 9z" fill="#7c9cff"/><path d="M'+(s.x-16)+' '+s.y+' v-16 l16-9 16 9 v16" fill="none" stroke="#7c9cff"/>'+
+      '<circle cx="'+s.x+'" cy="'+(s.y-26)+'" r="4" fill="#eef1f7"/>';
+    g.appendChild(el);
+  });
+  function bars(){
+    var l=EC.lang(), max=Math.max.apply(null,cnt.concat([1])), order=S.map(function(s,i){return i;}).sort(function(a,b){return cnt[b]-cnt[a];});
+    document.getElementById('bars').innerHTML=order.map(function(i,k){ return '<div class="bar-row'+(k===0&&cnt[i]?' top':'')+'"><div class="bl"><span>'+S[i][l]+'</span><span>'+cnt[i]+'</span></div><div class="bt"><i style="width:'+(cnt[i]/max*100)+'%"></i></div></div>'; }).join('');
+  }
+  function hit(i,quiet){
+    cnt[i]++; bars();
+    var s=S[i], c=document.createElementNS(NS,'circle'); c.setAttribute('cx',s.x); c.setAttribute('cy',s.y); c.setAttribute('r',3); c.setAttribute('fill','#ff6b4a');
+    flow.appendChild(c); var t0=performance.now();
+    (function a(t){ var p=(t-t0)/700; c.setAttribute('r',3+p*24); c.setAttribute('opacity',1-p); if(p<1) requestAnimationFrame(a); else c.remove(); })(t0);
+    if(!quiet) document.getElementById('sheet').innerHTML='<b>'+s[EC.lang()]+'</b>'+EC.t('Scheda tecnica aperta. Ogni apertura viene registrata, così a fine fiera si vede quali prodotti hanno interessato di più.','Technical sheet opened. Every open is logged, so after the fair you can see which products drew the most interest.');
+  }
+  g.addEventListener('click', function(e){ var st=e.target.closest('.st'); if(st) hit(+st.dataset.i); });
+  document.getElementById('sim').addEventListener('click', function(){
+    var n=0, tot=S.reduce(function(a,s){return a+s.w;},0);
+    (function go(){ if(n++>=50) return; var r=Math.random()*tot, i=0; while((r-=S[i].w)>0) i++; hit(i,true); setTimeout(go,60); })();
+  });
+  document.querySelectorAll('#twin .seg button').forEach(function(b){ b.addEventListener('click', function(){
+    document.querySelectorAll('#twin .seg button').forEach(function(x){x.classList.toggle('on',x===b);});
+    document.getElementById('truck').classList.toggle('on', b.dataset.m==='truck');
+  }); });
+  bars(); document.addEventListener('langchange', bars);
+})();
+</script>
+</body>
+</html>
