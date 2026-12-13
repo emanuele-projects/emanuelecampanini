@@ -1,4 +1,4 @@
-/* Portfolio Emanuele Campanini — script condiviso (funziona anche aprendo i file con doppio clic) */
+/* Portfolio Emanuele Campanini: script condiviso (funziona anche aprendo i file con doppio clic) */
 (function(){
   var root = document.documentElement;
   var BASE = root.getAttribute('data-base') || '';

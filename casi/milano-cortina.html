@@ -57,8 +57,8 @@
   <div class="oly-v on" data-v="ppl"><canvas id="dots" height="300"></canvas><p class="oly-cap"><span data-l="it">Ogni punto è una persona: circa 600 tra VIP, influencer e dipendenti, seguiti uno a uno in una decina di giorni. Passa il mouse sopra.</span><span data-l="en">Each dot is a person: around 600 VIPs, influencers and employees, looked after one by one over about ten days. Hover over them.</span></p></div>
   <div class="oly-v" data-v="map">
     <svg viewBox="0 0 700 300" style="width:100%"><path d="M0 250 L90 160 L150 210 L230 110 L300 190 L380 80 L460 170 L530 120 L600 200 L700 140 L700 300 L0 300Z" fill="#121a24"/>
-      <path d="M520 150 C 430 40, 250 40, 170 170" fill="none" stroke="#ff6b4a" stroke-dasharray="4 8" id="route"/>
-      <g class="pin" data-p="0"><circle cx="520" cy="150" r="9" fill="#ff6b4a"/><text x="535" y="145" fill="#eef1f7" font-size="16">Cortina</text></g>
+      <path d="M520 150 C 430 40, 250 40, 170 170" fill="none" stroke="#c6ff3d" stroke-dasharray="4 8" id="route"/>
+      <g class="pin" data-p="0"><circle cx="520" cy="150" r="9" fill="#c6ff3d"/><text x="535" y="145" fill="#eef1f7" font-size="16">Cortina</text></g>
       <g class="pin" data-p="1"><circle cx="170" cy="170" r="9" fill="#7c9cff"/><text x="80" y="200" fill="#eef1f7" font-size="16">Livigno</text></g></svg>
     <div class="oly-list" id="olylist"></div></div>
   <div class="oly-v" data-v="rep">
@@ -94,7 +94,7 @@
   (function loop(){ ctx.clearRect(0,0,W,H);
     D.forEach(function(d){ var dx=d.x-mx, dy=d.y-my, dd=dx*dx+dy*dy, push=dd<2500?(2500-dd)/2500*14:0, a=Math.atan2(dy,dx);
       d.x+=(d.tx+Math.cos(a)*push-d.x)*.08; d.y+=(d.ty+Math.sin(a)*push-d.y)*.08;
-      ctx.fillStyle=dd<2500?'#ff6b4a':'rgba(207,230,255,.7)'; ctx.beginPath(); ctx.arc(d.x,d.y,2.2,0,7); ctx.fill(); });
+      ctx.fillStyle=dd<2500?'#c6ff3d':'rgba(207,230,255,.7)'; ctx.beginPath(); ctx.arc(d.x,d.y,2.2,0,7); ctx.fill(); });
     requestAnimationFrame(loop); })();
   /* luoghi */
   var PL={it:[{b:'Segreteria organizzativa',t:'Il punto di riferimento per ogni ospite, prima e durante il viaggio.'},{b:'Comunicazione digitale',t:'Informazioni e aggiornamenti agli ospiti nei giorni dell\'evento.'},{b:'Attività one-to-one',t:'Attività ed escursioni gestite persona per persona tra Cortina e Livigno.'},{b:'Report quotidiani',t:'Ogni giorno, al cliente, il quadro di com\'era andata.'}],

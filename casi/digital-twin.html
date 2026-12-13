@@ -13,7 +13,7 @@
 .twin-stage svg{width:100%;display:block}
 .st{cursor:pointer}.st .halo{transform-box:fill-box;transform-origin:center;animation:halo 2.2s infinite}
 @keyframes halo{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(1.8)}}
-.st:hover .body{fill:#ff6b4a}
+.st:hover .body{fill:#c6ff3d}
 .truck{position:absolute;inset:0;background:rgba(11,13,18,.94);display:none;place-items:center;text-align:center;padding:30px;color:var(--mute)}
 .truck.on{display:grid}.truck b{display:block;font-family:var(--serif);font-size:48px;color:var(--acc);font-weight:500}
 .twin-side .ts-h{font:12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
@@ -69,7 +69,7 @@
       </svg>
       <div class="truck" id="truck">
         <div class="truck-in">
-          <div style="font-size:54px">🚚</div>
+          <svg width="74" height="44" viewBox="0 0 74 44" fill="none" stroke="#9aa3b5" stroke-width="2"><rect x="2" y="6" width="42" height="26" rx="3"/><path d="M44 14h14l10 10v8H44z"/><circle cx="16" cy="36" r="5"/><circle cx="56" cy="36" r="5"/></svg>
           <b>~€40K</b>
           <span data-l="it">per spedire un solo braccio robotico in fiera. E alla fine nessun dato su cosa ha interessato i visitatori.</span><span data-l="en">to ship a single robotic arm to a fair. And at the end, no data on what visitors cared about.</span>
         </div>
@@ -101,7 +101,7 @@
   var cnt=S.map(function(){return 0;}), g=document.getElementById('stations'), flow=document.getElementById('flow'), NS='http://www.w3.org/2000/svg';
   S.forEach(function(s,i){
     var el=document.createElementNS(NS,'g'); el.setAttribute('class','st'); el.dataset.i=i;
-    el.innerHTML='<circle class="halo" cx="'+s.x+'" cy="'+s.y+'" r="16" fill="none" stroke="#ff6b4a"/>'+
+    el.innerHTML='<circle class="halo" cx="'+s.x+'" cy="'+s.y+'" r="16" fill="none" stroke="#c6ff3d"/>'+
       '<path class="body" d="M'+(s.x-16)+' '+s.y+' l16 -9 16 9 -16 9z" fill="#7c9cff"/><path d="M'+(s.x-16)+' '+s.y+' v-16 l16-9 16 9 v16" fill="none" stroke="#7c9cff"/>'+
       '<circle cx="'+s.x+'" cy="'+(s.y-26)+'" r="4" fill="#eef1f7"/>';
     g.appendChild(el);
@@ -112,7 +112,7 @@
   }
   function hit(i,quiet){
     cnt[i]++; bars();
-    var s=S[i], c=document.createElementNS(NS,'circle'); c.setAttribute('cx',s.x); c.setAttribute('cy',s.y); c.setAttribute('r',3); c.setAttribute('fill','#ff6b4a');
+    var s=S[i], c=document.createElementNS(NS,'circle'); c.setAttribute('cx',s.x); c.setAttribute('cy',s.y); c.setAttribute('r',3); c.setAttribute('fill','#c6ff3d');
     flow.appendChild(c); var t0=performance.now();
     (function a(t){ var p=(t-t0)/700; c.setAttribute('r',3+p*24); c.setAttribute('opacity',1-p); if(p<1) requestAnimationFrame(a); else c.remove(); })(t0);
     if(!quiet) document.getElementById('sheet').innerHTML='<b>'+s[EC.lang()]+'</b>'+EC.t('Scheda tecnica aperta. Ogni apertura viene registrata, così a fine fiera si vede quali prodotti hanno interessato di più.','Technical sheet opened. Every open is logged, so after the fair you can see which products drew the most interest.');

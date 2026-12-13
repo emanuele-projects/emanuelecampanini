@@ -54,7 +54,7 @@
       <rect x="40" y="120" width="200" height="80" rx="14" fill="#151923" stroke="#3a4255"/><text x="140" y="155" fill="#eef1f7" text-anchor="middle" font-size="15"><tspan data-l="it">Gestionale su misura</tspan><tspan data-l="en">Custom event tool</tspan></text><text x="140" y="178" fill="#6b7488" text-anchor="middle" font-size="12"><tspan data-l="it">non parla con nulla</tspan><tspan data-l="en">talks to nothing</tspan></text>
       <rect x="520" y="120" width="200" height="80" rx="14" fill="#151923" stroke="#3a4255"/><text x="620" y="155" fill="#eef1f7" text-anchor="middle" font-size="15">CRM</text><text x="620" y="178" fill="#6b7488" text-anchor="middle" font-size="12"><tspan data-l="it">nessun dato sugli eventi</tspan><tspan data-l="en">no event data</tspan></text>
       <path d="M250 160 H510" stroke="#ff5f57" stroke-dasharray="6 8"/><text x="380" y="150" fill="#ff5f57" text-anchor="middle" font-size="26">✕</text>
-      <text x="140" y="250" fill="#9aa3b5" text-anchor="middle" font-size="13">📞 <tspan data-l="it">conferme telefoniche una a una</tspan><tspan data-l="en">one-by-one confirmation calls</tspan></text>
+      <text x="140" y="250" fill="#9aa3b5" text-anchor="middle" font-size="13"><tspan data-l="it">conferme telefoniche una a una</tspan><tspan data-l="en">one-by-one confirmation calls</tspan></text>
       <text x="620" y="250" fill="#9aa3b5" text-anchor="middle" font-size="13"><tspan data-l="it">il marketing non vede i risultati</tspan><tspan data-l="en">marketing can't see results</tspan></text>
     </g>
     <g id="cv-after">
@@ -63,8 +63,8 @@
       <path id="pA" d="M220 145 H540" stroke="#3ee0b0" stroke-opacity=".5"/><path id="pB" d="M540 170 H220" stroke="#3ee0b0" stroke-opacity=".5"/>
       <text x="380" y="132" fill="#3ee0b0" text-anchor="middle" font-size="12"><tspan data-l="it">dati sincronizzati</tspan><tspan data-l="en">synced data</tspan></text>
       <g id="pk"></g>
-      <rect x="40" y="245" width="170" height="44" rx="10" fill="none" stroke="#3a4255"/><text x="125" y="272" fill="#cbd2df" text-anchor="middle" font-size="13">✉️ <tspan data-l="it">email automatiche</tspan><tspan data-l="en">automated emails</tspan></text>
-      <rect x="525" y="245" width="220" height="44" rx="10" fill="none" stroke="#3a4255"/><text x="635" y="272" fill="#cbd2df" text-anchor="middle" font-size="13">💊 <tspan data-l="it">partecipazione → acquisti</tspan><tspan data-l="en">attendance → purchases</tspan></text>
+      <rect x="40" y="245" width="170" height="44" rx="10" fill="none" stroke="#3a4255"/><text x="125" y="272" fill="#cbd2df" text-anchor="middle" font-size="13"><tspan data-l="it">email automatiche</tspan><tspan data-l="en">automated emails</tspan></text>
+      <rect x="525" y="245" width="220" height="44" rx="10" fill="none" stroke="#3a4255"/><text x="635" y="272" fill="#cbd2df" text-anchor="middle" font-size="13"><tspan data-l="it">partecipazione → acquisti</tspan><tspan data-l="en">attendance → purchases</tspan></text>
       <text x="380" y="60" fill="#6b7488" text-anchor="middle" font-size="12"><tspan data-l="it">con Cvent e Reply, system integrator</tspan><tspan data-l="en">with Cvent and Reply, system integrator</tspan></text>
     </g>
   </svg>
@@ -90,7 +90,7 @@
   }); });
   /* pacchetti di dati che scorrono */
   var NS='http://www.w3.org/2000/svg', pk=document.getElementById('pk'), P=[];
-  for(var i=0;i<8;i++){ var c=document.createElementNS(NS,'circle'); c.setAttribute('r',4); c.setAttribute('fill', i%2?'#3ee0b0':'#ff6b4a'); pk.appendChild(c); P.push({el:c,t:i/8,dir:i%2}); }
+  for(var i=0;i<8;i++){ var c=document.createElementNS(NS,'circle'); c.setAttribute('r',4); c.setAttribute('fill', i%2?'#3ee0b0':'#c6ff3d'); pk.appendChild(c); P.push({el:c,t:i/8,dir:i%2}); }
   (function loop(){ P.forEach(function(p){ p.t=(p.t+.004)%1; var x=p.dir?540-p.t*320:220+p.t*320, y=p.dir?170:145; p.el.setAttribute('cx',x); p.el.setAttribute('cy',y); }); requestAnimationFrame(loop); })();
   /* flusso di registrazione */
   var F={it:[['Invito','Gestito nel gestionale isolato','Invito inviato e tracciato da Cvent'],['Registrazione','Raccolta dati nel gestionale isolato','Registrazione online, dati subito nel CRM'],['Conferma','Telefonata una a una','Email automatica di conferma'],['Promemoria','Altre telefonate','Email automatiche a ogni fase'],['Partecipazione','Il dato resta nel gestionale','La partecipazione arriva in Veeva'],['Dopo l\'evento','Nessun legame con le vendite','Partecipazione legata agli acquisti, per riattivare i contatti dormienti']],
